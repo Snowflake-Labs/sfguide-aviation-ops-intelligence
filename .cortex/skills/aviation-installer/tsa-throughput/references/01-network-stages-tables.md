@@ -36,7 +36,7 @@ CREATE OR REPLACE EXTERNAL ACCESS INTEGRATION {EAI_TSA_GOV}
 
 ## Stages
 
-Both stages require `SNOWFLAKE_SSE` encryption — this is mandatory for `AI_EXTRACT`.
+Both stages are configured with `SNOWFLAKE_SSE` encryption (`AI_EXTRACT` supports both server-side `SNOWFLAKE_SSE` and client-side `SNOWFLAKE_FULL` stage encryption).
 
 ```sql
 CREATE STAGE IF NOT EXISTS {TARGET_DB}.{SCHEMA}.TSA_PDF_STAGE
