@@ -5567,7 +5567,7 @@ CREATE OR REPLACE EXTERNAL ACCESS INTEGRATION {eai_tsa_gov}
   COMMENT = '{tracking_tag}';
 
 -- -----------------------------------------------------------------------------
--- Stages (SNOWFLAKE_SSE required for AI_EXTRACT)
+-- Stages (AI_EXTRACT supports both SNOWFLAKE_SSE and SNOWFLAKE_FULL encryption)
 -- -----------------------------------------------------------------------------
 CREATE STAGE IF NOT EXISTS {database}.{schema}.TSA_PDF_STAGE
   DIRECTORY  = (ENABLE = TRUE)

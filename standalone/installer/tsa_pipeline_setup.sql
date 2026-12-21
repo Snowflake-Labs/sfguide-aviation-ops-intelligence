@@ -31,7 +31,8 @@ ALTER SESSION SET query_tag = '{"origin":"sf_sit-is-aviation","name":"oss-aviati
 
 -- =============================================================================
 -- 1. STAGES
--- Both stages must use SNOWFLAKE_SSE encryption — required for AI_EXTRACT.
+-- Both stages use SNOWFLAKE_SSE encryption (AI_EXTRACT supports both
+-- SNOWFLAKE_SSE server-side and SNOWFLAKE_FULL client-side stage encryption).
 -- =============================================================================
 
 CREATE STAGE IF NOT EXISTS TSA_pdf_stage
